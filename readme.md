@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Harshitha Savadatti 💕  
+# Hi there 👋, I'm Harshitha Savadatti 
 
 ✨ Data Scientist | Generative AI Engineer | Python Developer  
 📍 India | 💼 Open to Work | 🌱 Lifelong Learner  
